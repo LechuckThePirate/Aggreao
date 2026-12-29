@@ -249,7 +249,7 @@ function ns.Meter_Render(list, title, alert, text, others)
         local r, g, b = classColor(e.class)
         row:SetStatusBarColor(r, g, b, 0.9)
         row:SetValue(math.min(e.pct, 100))
-        row.name:SetText(e.name)
+        row.name:SetText(e.isMe and L["Me"] or e.name) -- your own bar is found at a glance
         row.pct:SetText(("%d%%"):format(math.floor(e.pct + 0.5)))
         -- the icon: a paw for a pet, the role's for a player (the row is reused, so set both every time)
         local coords = e.role and ns.char.showRoles and ROLE_COORDS[e.role]
