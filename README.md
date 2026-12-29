@@ -23,7 +23,7 @@ the Classic "Forever" beta. Development targets Forever for now.
 Copy or symlink this repo's root as `Aggreao` into the client's AddOns folder:
 
 ```
-World of Warcraft/_classic_beta_/Interface/AddOns/Aggreao/
+World of Warcraft/_forever_/Interface/AddOns/Aggreao/
 ```
 
 ## Development

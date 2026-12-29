@@ -42,7 +42,7 @@ luacheck Aggreao.lua Localization Modules Aggreao.test.lua test setupTests.lua  
 ```
 
 No deploy script: copy or symlink the repo root as `Aggreao` into
-`D:\Games\World of Warcraft\_classic_beta_\Interface\AddOns\` (without `test/`, `images/`, `*.test.lua`, `setupTests.lua`), then
+`D:\Games\World of Warcraft\_forever_\Interface\AddOns\` (without `test/`, `images/`, `*.test.lua`, `setupTests.lua`), then
 `/reload`. (Another copy of the addon is also installed in the other clients' AddOns folders.)
 
 ## Code conventions
