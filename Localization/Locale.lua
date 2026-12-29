@@ -51,6 +51,7 @@ local es = {
     ["Never"] = "Nunca",
     ["Enemies listed: %d"] = "Enemigos en la lista: %d",
     ["Other mobs"] = "Otros mobs",
+    ["Me"] = "Yo",
 
     -- enemy list
     ["Enemies"] = "Enemigos",

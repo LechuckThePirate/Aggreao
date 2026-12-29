@@ -72,6 +72,16 @@ describe("Meter", function()
         assert.are.equal("Boss", messageText())
     end)
 
+    it("your own bar says Me, not your name; the others keep theirs", function()
+        start()
+        WowMock.AddUnit("player", "Lechuck", "MAGE", "DAMAGER")
+        target()
+        FireEvent("PLAYER_TARGET_CHANGED")
+        local names = {}
+        for i, row in ipairs(visibleRows()) do names[i] = row.name._text end
+        assert.are.same({ "Tank", "Me", "Healer" }, names)
+    end)
+
     describe("title bar", function()
         it("has the addon's name as title, a padlock and a close button", function()
             start()
